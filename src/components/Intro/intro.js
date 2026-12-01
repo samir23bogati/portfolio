@@ -35,7 +35,7 @@ function tokenize(line) {
     [/^[a-zA-Z_$][a-zA-Z0-9_$]*(?=\s*\()/, "tc-fn"],
     [/^[a-zA-Z_$][a-zA-Z0-9_$]*(?=\s*:)/, "tc-prop"],
     [/^[a-zA-Z_$][a-zA-Z0-9_$]*/, "tc-id"],
-    [/^[\[\]{}(),;.]/, "tc-pun"],
+    [/^[]{}();,.]/, "tc-pun"],
     [/^./, "tc-op"],
   ];
 
